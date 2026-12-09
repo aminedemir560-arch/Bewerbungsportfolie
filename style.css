@@ -778,6 +778,132 @@
   }
   .btn-primary:hover, .btn-primary:focus-visible { opacity: 0.85; }
 
+  .btn-outline {
+    display: inline-block;
+    font-size: 12.5px;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--bordeaux);
+    border: 1px solid var(--bordeaux);
+    border-radius: 24px;
+    padding: 10px 22px;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+  .btn-outline:hover, .btn-outline:focus-visible { background: var(--bordeaux); color: #fff; }
+
+  /* Qualifikationsseite */
+  .quali-kicker {
+    font-size: 12.5px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--cappuccino);
+    margin: 0 0 8px;
+  }
+  .quali-h1 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    font-size: 30px;
+    letter-spacing: 1px;
+    color: var(--espresso);
+    margin: 0 0 16px;
+  }
+
+  .quali-section-label {
+    font-size: 12px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--cappuccino);
+    margin: 56px 0 20px;
+  }
+  .quali-section-label:first-of-type { margin-top: 40px; }
+
+  .feature-quali {
+    background: #fff;
+    border: 1px solid var(--nude);
+    border-left: 4px solid var(--bordeaux);
+    border-radius: 12px;
+    padding: 34px 38px;
+    margin-bottom: 24px;
+  }
+  .feature-quali-label {
+    font-size: 12px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: var(--bordeaux);
+    margin-bottom: 10px;
+  }
+  .feature-quali-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: var(--espresso);
+    margin-bottom: 14px;
+  }
+  .feature-quali-quote {
+    font-size: 15px;
+    color: var(--espresso);
+    opacity: 0.88;
+    max-width: 620px;
+    margin-bottom: 22px;
+  }
+  .feature-quali-links { display: flex; gap: 14px; flex-wrap: wrap; }
+
+  .quali-compact { border-top: 1px solid var(--nude); margin-top: 6px; }
+  .quali-compact-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 16px 2px;
+    border-bottom: 1px solid var(--nude);
+  }
+  .quali-compact-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 15.5px;
+    color: var(--espresso);
+  }
+  .quali-compact-date {
+    font-size: 12.5px;
+    color: var(--cappuccino);
+    margin-top: 3px;
+  }
+  .quali-compact-link {
+    font-size: 12px;
+    letter-spacing: 0.3px;
+    text-transform: uppercase;
+    color: var(--bordeaux);
+    text-decoration: none;
+    border-bottom: 1px solid var(--bordeaux);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .prep-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 14px 2px;
+    border-bottom: 1px solid var(--nude);
+  }
+  .prep-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 15.5px;
+    color: var(--espresso);
+  }
+  .prep-status {
+    font-size: 12.5px;
+    color: var(--cappuccino);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  @media (max-width: 640px) {
+    .feature-quali { padding: 26px 22px; }
+    .quali-compact-row, .prep-row { flex-direction: column; align-items: flex-start; gap: 4px; }
+  }
+
   /* Zurück-Link auf Unterseiten */
   .backlink {
     display: inline-block;
