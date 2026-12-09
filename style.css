@@ -684,6 +684,37 @@
   .landing-wrap h1.wordmark { margin-bottom: 6px; }
   .landing-wrap .doctitle { margin-top: 2px; margin-bottom: 50px; }
 
+  .landing-identity {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 4px;
+  }
+  .landing-photo {
+    width: 112px;
+    height: 112px;
+    object-fit: cover;
+    object-position: 50% 30%;
+    border-radius: 50%;
+    border: 2px solid var(--gold);
+    flex-shrink: 0;
+  }
+  .landing-identity-text { text-align: left; }
+  .landing-identity-text h1.wordmark,
+  .landing-identity-text .doctitle { text-align: left; }
+  .landing-monogram { margin: 0 0 12px; }
+
+  @media (max-width: 560px) {
+    .landing-identity { flex-direction: column; text-align: center; }
+    .landing-photo { width: 140px; height: 140px; }
+    .landing-identity-text { text-align: center; }
+    .landing-identity-text h1.wordmark,
+    .landing-identity-text .doctitle { text-align: center; }
+    .landing-monogram { margin: 0 auto 12px; }
+  }
+
   .tiles {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -729,6 +760,23 @@
   @media (max-width: 560px) {
     .tiles { grid-template-columns: 1fr; }
   }
+
+  /* Prominenter Aktions-Link (z.B. "Live-Landingpage ansehen") */
+  .btn-primary {
+    display: inline-block;
+    font-size: 13px;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #fff;
+    background: var(--bordeaux);
+    border-radius: 24px;
+    padding: 12px 26px;
+    text-decoration: none;
+    margin: 8px 0 20px;
+    transition: opacity 0.2s ease;
+  }
+  .btn-primary:hover, .btn-primary:focus-visible { opacity: 0.85; }
 
   /* Zurück-Link auf Unterseiten */
   .backlink {
