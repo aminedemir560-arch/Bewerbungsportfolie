@@ -182,6 +182,12 @@
     margin-top: 16px;
     align-items: stretch;
   }
+  @media (max-width: 860px) {
+    .skills-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 560px) {
+    .skills-grid { grid-template-columns: 1fr; }
+  }
   .skill-block {
     background: #fff;
     border: 1px solid var(--nude);
