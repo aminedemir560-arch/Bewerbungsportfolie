@@ -766,11 +766,14 @@
     font-size: 13px;
     letter-spacing: 0.2px;
     color: var(--cappuccino);
+  }
+  .landing-contact a {
+    color: var(--cappuccino);
     text-decoration: none;
     border-bottom: 1px solid var(--cappuccino);
     padding-bottom: 2px;
   }
-  .landing-contact:hover { color: var(--bordeaux); border-bottom-color: var(--bordeaux); }
+  .landing-contact a:hover { color: var(--bordeaux); border-bottom-color: var(--bordeaux); }
 
   @media (max-width: 560px) {
     .tiles { grid-template-columns: 1fr; }
