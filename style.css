@@ -816,51 +816,36 @@
   }
   .quali-section-label:first-of-type { margin-top: 40px; }
 
-  .quali-compact { border-top: 1px solid var(--nude); margin-top: 6px; }
-  .quali-compact-row {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
+  .cert-tile-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 18px;
-    padding: 16px 2px;
-    border-bottom: 1px solid var(--nude);
+    margin-top: 6px;
   }
-  .quali-compact-row--featured {
+  .cert-tile {
+    display: flex;
+    flex-direction: column;
     align-items: flex-start;
-    padding: 22px 20px;
     background: #fff;
     border: 1px solid var(--nude);
-    border-left: 4px solid var(--bordeaux);
-    border-bottom: 1px solid var(--nude);
+    border-top: 3px solid var(--bordeaux);
     border-radius: 10px;
-    margin-bottom: 14px;
+    padding: 22px 20px;
+    height: 100%;
   }
-  .quali-compact-title {
+  .cert-tile-title {
     font-family: 'Playfair Display', serif;
     font-size: 15.5px;
     color: var(--espresso);
+    margin-bottom: 8px;
+    flex: 1;
   }
-  .quali-compact-row--featured .quali-compact-title { font-size: 17px; }
-  .quali-compact-date {
-    font-size: 12.5px;
+  .cert-tile-date {
+    font-size: 12px;
     color: var(--cappuccino);
-    margin-top: 3px;
+    margin-bottom: 16px;
   }
-  .quali-compact-quote {
-    font-size: 14px;
-    color: var(--espresso);
-    opacity: 0.85;
-    max-width: 480px;
-    margin: 10px 0 0;
-  }
-  .quali-compact-actions {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    align-items: flex-end;
-    flex-shrink: 0;
-  }
-  .quali-compact-link {
+  .cert-tile-btn {
     font-size: 11.5px;
     letter-spacing: 0.3px;
     text-transform: uppercase;
@@ -869,14 +854,20 @@
     text-decoration: none;
     border: 1px solid var(--bordeaux);
     border-radius: 20px;
-    padding: 7px 16px;
+    padding: 8px 18px;
     white-space: nowrap;
-    flex-shrink: 0;
     transition: background 0.2s ease, color 0.2s ease;
   }
-  .quali-compact-link:hover, .quali-compact-link:focus-visible {
+  .cert-tile-btn:hover, .cert-tile-btn:focus-visible {
     background: var(--bordeaux);
     color: #fff;
+  }
+
+  @media (max-width: 860px) {
+    .cert-tile-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 560px) {
+    .cert-tile-grid { grid-template-columns: 1fr; }
   }
 
   .prep-row {
@@ -900,9 +891,7 @@
   }
 
   @media (max-width: 640px) {
-    .quali-compact-row, .prep-row { flex-direction: column; align-items: flex-start; gap: 4px; }
-    .quali-compact-row--featured { gap: 12px; }
-    .quali-compact-actions { align-items: flex-start; width: 100%; }
+    .prep-row { flex-direction: column; align-items: flex-start; gap: 4px; }
   }
 
   /* Zurück-Link auf Unterseiten */
