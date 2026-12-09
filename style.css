@@ -714,7 +714,7 @@
     width: 128px;
     height: 128px;
     object-fit: cover;
-    object-position: 50% 8%;
+    object-position: 50% 12%;
     border-radius: 50%;
     border: 2px solid var(--gold);
     flex-shrink: 0;
