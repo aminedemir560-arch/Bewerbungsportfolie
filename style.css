@@ -816,36 +816,6 @@
   }
   .quali-section-label:first-of-type { margin-top: 40px; }
 
-  .feature-quali {
-    background: #fff;
-    border: 1px solid var(--nude);
-    border-left: 4px solid var(--bordeaux);
-    border-radius: 12px;
-    padding: 34px 38px;
-    margin-bottom: 24px;
-  }
-  .feature-quali-label {
-    font-size: 12px;
-    letter-spacing: 0.6px;
-    text-transform: uppercase;
-    color: var(--bordeaux);
-    margin-bottom: 10px;
-  }
-  .feature-quali-title {
-    font-family: 'Playfair Display', serif;
-    font-size: 20px;
-    color: var(--espresso);
-    margin-bottom: 14px;
-  }
-  .feature-quali-quote {
-    font-size: 15px;
-    color: var(--espresso);
-    opacity: 0.88;
-    max-width: 620px;
-    margin-bottom: 22px;
-  }
-  .feature-quali-links { display: flex; gap: 14px; flex-wrap: wrap; }
-
   .quali-compact { border-top: 1px solid var(--nude); margin-top: 6px; }
   .quali-compact-row {
     display: flex;
@@ -855,15 +825,40 @@
     padding: 16px 2px;
     border-bottom: 1px solid var(--nude);
   }
+  .quali-compact-row--featured {
+    align-items: flex-start;
+    padding: 22px 20px;
+    background: #fff;
+    border: 1px solid var(--nude);
+    border-left: 4px solid var(--bordeaux);
+    border-bottom: 1px solid var(--nude);
+    border-radius: 10px;
+    margin-bottom: 14px;
+  }
   .quali-compact-title {
     font-family: 'Playfair Display', serif;
     font-size: 15.5px;
     color: var(--espresso);
   }
+  .quali-compact-row--featured .quali-compact-title { font-size: 17px; }
   .quali-compact-date {
     font-size: 12.5px;
     color: var(--cappuccino);
     margin-top: 3px;
+  }
+  .quali-compact-quote {
+    font-size: 14px;
+    color: var(--espresso);
+    opacity: 0.85;
+    max-width: 480px;
+    margin: 10px 0 0;
+  }
+  .quali-compact-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: flex-end;
+    flex-shrink: 0;
   }
   .quali-compact-link {
     font-size: 11.5px;
@@ -905,8 +900,9 @@
   }
 
   @media (max-width: 640px) {
-    .feature-quali { padding: 26px 22px; }
     .quali-compact-row, .prep-row { flex-direction: column; align-items: flex-start; gap: 4px; }
+    .quali-compact-row--featured { gap: 12px; }
+    .quali-compact-actions { align-items: flex-start; width: 100%; }
   }
 
   /* Zurück-Link auf Unterseiten */
