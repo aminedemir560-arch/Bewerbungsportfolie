@@ -449,6 +449,11 @@
     box-shadow: 0 20px 45px -10px rgba(0,0,0,0.55);
     display: block;
   }
+  .pdf-embed-cta { display: none; margin: 8px 0 20px; }
+  @media (max-width: 640px) {
+    .pdf-embed, .pdf-embed-hint { display: none; }
+    .pdf-embed-cta { display: inline-block; }
+  }
   .ls-video { width: 100%; border-radius: 10px; background: #000; display: block; box-shadow: 0 20px 45px -10px rgba(0,0,0,0.55); }
   .ls-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin: 22px 0 8px; }
   .ls-stats div { background: rgba(255,255,255,0.06); border: 1px solid rgba(228,203,180,0.25); border-radius: 10px; padding: 14px 10px; text-align: center; }
