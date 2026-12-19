@@ -947,7 +947,7 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 236px;
+    width: 272px;
     font-size: 13px;
     letter-spacing: 0.4px;
     text-transform: uppercase;
