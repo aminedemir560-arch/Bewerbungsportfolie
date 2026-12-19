@@ -12,15 +12,16 @@
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://aminedemir560-arch.github.io/Bewerbungsportfolie/profile.jpg">
-<link rel="icon" type="image/svg+xml" href="ad-logo.svg">
-<link rel="stylesheet" href="style.css?v=15">
+<link rel="icon" type="image/svg+xml" href="ad-logo-nav.svg">
+<link rel="stylesheet" href="style.css?v=16">
 </head>
 <body>
 
 <nav class="sitenav">
   <div class="sitenav-inner">
-    <a class="sitenav-brand" href="index.html"><img src="ad-logo.svg" alt="AD" class="sitenav-logo">AMINE DEMIR</a>
-    <div class="sitenav-links">
+    <a class="sitenav-brand" href="index.html"><img src="ad-logo-nav.svg" alt="AD" class="sitenav-logo">AMINE DEMIR</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNavLinks" aria-label="Menü öffnen" type="button"><span></span></button>
+    <div class="sitenav-links" id="siteNavLinks">
       <a href="index.html">Start</a>
       <a href="projekte.html">Projekte</a>
       <a href="ueber-mich.html">Über mich</a>
@@ -29,6 +30,32 @@
     </div>
   </div>
 </nav>
+<script>
+(function(){
+  var btn = document.getElementById('navToggle');
+  var links = document.getElementById('siteNavLinks');
+  if(!btn || !links) return;
+  function close(){
+    links.classList.remove('open');
+    btn.setAttribute('aria-expanded','false');
+    btn.setAttribute('aria-label','Menü öffnen');
+  }
+  function open(){
+    links.classList.add('open');
+    btn.setAttribute('aria-expanded','true');
+    btn.setAttribute('aria-label','Menü schließen');
+  }
+  btn.addEventListener('click', function(){
+    if(links.classList.contains('open')) close(); else open();
+  });
+  links.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', close);
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && links.classList.contains('open')){ close(); btn.focus(); }
+  });
+})();
+</script>
 
 <div class="hero-wrap">
   <div class="hero-grid">
@@ -48,9 +75,9 @@
   </div>
 
   <div class="proof-bar">
-    <span>8 Fachmodule abgeschlossen</span>
+    <span>7 Fachmodule abgeschlossen</span>
     <span class="proof-dot">·</span>
-    <span>2 Scrum-Zertifizierungen</span>
+    <span>Scrum Master – Zusatzqualifikation</span>
     <span class="proof-dot">·</span>
     <span>WooCommerce &amp; Shopify</span>
     <span class="proof-dot">·</span>

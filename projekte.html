@@ -6,15 +6,16 @@
 <meta name="robots" content="index, follow">
 <title>Meine Projekte · Amine Demir</title>
 <meta name="description" content="Arbeitsproben von Amine Demir: DS Pflasterbau (Live-Projekt), WooCommerce-Lernshop, Performance-Marketing-Konzept für buttinette und weitere Case Studys.">
-<link rel="icon" type="image/svg+xml" href="ad-logo.svg">
-<link rel="stylesheet" href="style.css?v=15">
+<link rel="icon" type="image/svg+xml" href="ad-logo-nav.svg">
+<link rel="stylesheet" href="style.css?v=16">
 </head>
 <body>
 
 <nav class="sitenav">
   <div class="sitenav-inner">
-    <a class="sitenav-brand" href="index.html"><img src="ad-logo.svg" alt="AD" class="sitenav-logo">AMINE DEMIR</a>
-    <div class="sitenav-links">
+    <a class="sitenav-brand" href="index.html"><img src="ad-logo-nav.svg" alt="AD" class="sitenav-logo">AMINE DEMIR</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNavLinks" aria-label="Menü öffnen" type="button"><span></span></button>
+    <div class="sitenav-links" id="siteNavLinks">
       <a href="index.html">Start</a>
       <a href="projekte.html">Projekte</a>
       <a href="ueber-mich.html">Über mich</a>
@@ -23,10 +24,36 @@
     </div>
   </div>
 </nav>
+<script>
+(function(){
+  var btn = document.getElementById('navToggle');
+  var links = document.getElementById('siteNavLinks');
+  if(!btn || !links) return;
+  function close(){
+    links.classList.remove('open');
+    btn.setAttribute('aria-expanded','false');
+    btn.setAttribute('aria-label','Menü öffnen');
+  }
+  function open(){
+    links.classList.add('open');
+    btn.setAttribute('aria-expanded','true');
+    btn.setAttribute('aria-label','Menü schließen');
+  }
+  btn.addEventListener('click', function(){
+    if(links.classList.contains('open')) close(); else open();
+  });
+  links.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', close);
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && links.classList.contains('open')){ close(); btn.focus(); }
+  });
+})();
+</script>
 
 <div class="wrap">
 
-  <a class="backlink" href="index.html">← Zur Übersicht</a>
+  <p class="breadcrumb"><a href="index.html">Start</a> / Projekte</p>
 
   <header id="top" style="text-align:left; border-bottom:none; padding-bottom:0;">
     <p class="quali-kicker">Amine Demir</p>
@@ -35,7 +62,7 @@
   </header>
 
   <div class="lead">
-    <p style="margin:0;">Drei Projekte zeigen, wie ich arbeite: vom Live-Kundenprojekt über ein Shopsystem-Übungsprojekt bis zum Performance-Marketing-Konzept auf Basis öffentlicher Daten. Jede Karte ist klar gekennzeichnet, ob es sich um ein echtes, laufendes oder ein Weiterbildungsprojekt handelt.</p>
+    <p style="margin:0;">Drei ausgewählte Hauptprojekte zeigen, wie ich arbeite: vom Live-Kundenprojekt über ein Shopsystem-Übungsprojekt bis zum Performance-Marketing-Konzept auf Basis öffentlicher Daten. Jede Karte ist klar gekennzeichnet, ob es sich um ein echtes, laufendes oder ein Weiterbildungsprojekt handelt.</p>
   </div>
 
   <div class="pgrid">
@@ -106,7 +133,7 @@
     <a class="pcard pcard-small" href="projekt-fritzkola.html">
       <div class="pcard-media">
         <img src="fritzkola-01.png" alt="Fritz-Kola Kampagnenkonzept">
-        <span class="pcard-badge badge-concept">Eigeninitiative-Projekt</span>
+        <span class="pcard-badge badge-concept">Konzeptprojekt Weiterbildung</span>
       </div>
       <div class="pcard-body">
         <h3 class="pcard-title">Fritz-Kola – Kampagnenkonzept</h3>
@@ -127,7 +154,6 @@
     </a>
   </div>
 
-  <a class="backlink" href="index.html" style="margin-top:50px;">← Zur Übersicht</a>
 
 </div>
 

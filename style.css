@@ -561,7 +561,18 @@
     align-items: center;
     gap: 10px;
   }
-  .sitenav-logo { width: 26px; height: 26px; flex-shrink: 0; }
+  .sitenav-logo { width: 34px; height: 34px; flex-shrink: 0; }
+  .sitenav-brand { gap: 14px; }
+
+  .breadcrumb {
+    font-size: 12.5px;
+    letter-spacing: 0.3px;
+    color: var(--cappuccino);
+    margin: 0 0 30px;
+  }
+  .breadcrumb a { color: var(--bordeaux); text-decoration: none; border-bottom: 1px solid var(--bordeaux); padding-bottom: 1px; }
+  .breadcrumb a:hover { opacity: 0.75; }
+
   .sitenav-links { display: flex; gap: 26px; }
   .sitenav-links a {
     font-size: 12.5px;
@@ -579,6 +590,63 @@
     border-bottom-color: var(--bordeaux);
   }
 
+  /* Mobiles Hamburger-Menü */
+  .nav-toggle {
+    display: none;
+    appearance: none;
+    background: none;
+    border: 1.5px solid var(--espresso);
+    border-radius: 8px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    cursor: pointer;
+    position: relative;
+  }
+  .nav-toggle span,
+  .nav-toggle span::before,
+  .nav-toggle span::after {
+    content: '';
+    position: absolute;
+    left: 9px;
+    right: 9px;
+    height: 2px;
+    background: var(--espresso);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+  .nav-toggle span { top: 19px; }
+  .nav-toggle span::before { top: -7px; }
+  .nav-toggle span::after { top: 7px; }
+  .nav-toggle[aria-expanded="true"] span { background: transparent; }
+  .nav-toggle[aria-expanded="true"] span::before { transform: translateY(7px) rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] span::after { transform: translateY(-7px) rotate(-45deg); }
+  .nav-toggle:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+  @media (max-width: 640px) {
+    .sitenav-inner { flex-direction: row; align-items: center; justify-content: space-between; padding: 12px 20px; }
+    .nav-toggle { display: block; }
+    .sitenav-links {
+      display: none;
+      position: absolute;
+      top: 100%; left: 0; right: 0;
+      flex-direction: column;
+      gap: 0;
+      background: var(--creme);
+      border-bottom: 1px solid var(--nude);
+      box-shadow: 0 12px 24px -12px rgba(59,36,23,0.3);
+      padding: 6px 0;
+    }
+    .sitenav-links.open { display: flex; }
+    .sitenav-links a {
+      padding: 14px 24px;
+      font-size: 13px;
+      border-bottom: 1px solid var(--nude);
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .sitenav-links a:last-child { border-bottom: none; }
+    .sitenav { position: sticky; }
+  }
   /* Case-Study Kachelübersicht */
   .case-grid {
     display: grid;
@@ -682,14 +750,13 @@
   }
   .case-group-label:first-of-type { margin-top: 30px; }
 
-  @media (max-width: 720px) {
+  @media (max-width: 720px) and (min-width: 641px) {
     .case-grid { grid-template-columns: repeat(2, 1fr); }
-    .sitenav-inner { padding: 12px 20px; flex-direction: column; gap: 10px; }
+    .sitenav-inner { padding: 12px 20px; }
     .sitenav-links { gap: 14px 18px; flex-wrap: wrap; justify-content: center; }
   }
-  @media (max-width: 420px) {
-    .sitenav-links { gap: 10px 14px; }
-    .sitenav-links a { font-size: 11px; }
+  @media (max-width: 720px) {
+    .case-grid { grid-template-columns: repeat(2, 1fr); }
   }
   @media (max-width: 480px) {
     .case-grid { grid-template-columns: 1fr; }
@@ -1019,6 +1086,14 @@
     border-radius: 10px;
     padding: 22px 20px;
     height: 100%;
+  }
+  .cert-tile-kicker {
+    font-size: 10px;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--bordeaux);
+    margin-bottom: 6px;
   }
   .cert-tile-title {
     font-family: 'Playfair Display', serif;

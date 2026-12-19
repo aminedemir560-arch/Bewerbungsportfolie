@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 70 160 160" width="160" height="160">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&amp;display=swap');
+      .mono { font-family: 'Playfair Display', Georgia, 'Times New Roman', serif; font-weight: 700; }
+    </style>
+  </defs>
+  <circle cx="110" cy="150" r="58" fill="none" stroke="#3B2417" stroke-width="2.2"/>
+  <text x="110" y="169" text-anchor="middle" class="mono" font-size="46" fill="#3B2417" letter-spacing="1">AD</text>
+</svg>
