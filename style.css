@@ -941,36 +941,40 @@
   }
 
   /* Prominenter Aktions-Link (z.B. "Live-Landingpage ansehen") */
-  .btn-primary {
-    display: inline-block;
+  .btn-primary,
+  .btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 236px;
     font-size: 13px;
     letter-spacing: 0.4px;
     text-transform: uppercase;
     font-weight: 600;
+    border-radius: 24px;
+    padding: 14px 26px;
+    text-decoration: none;
+    box-sizing: border-box;
+    border: 1.5px solid var(--bordeaux);
+  }
+  .btn-primary {
     color: #fff;
     background: var(--bordeaux);
-    border-radius: 24px;
-    padding: 12px 26px;
-    text-decoration: none;
     margin: 8px 0 20px;
     transition: opacity 0.2s ease;
   }
   .btn-primary:hover, .btn-primary:focus-visible { opacity: 0.85; }
 
   .btn-outline {
-    display: inline-block;
-    font-size: 12.5px;
-    letter-spacing: 0.4px;
-    text-transform: uppercase;
-    font-weight: 600;
     color: var(--bordeaux);
-    border: 1px solid var(--bordeaux);
-    border-radius: 24px;
-    padding: 10px 22px;
-    text-decoration: none;
+    background: transparent;
     transition: background 0.2s ease, color 0.2s ease;
   }
   .btn-outline:hover, .btn-outline:focus-visible { background: var(--bordeaux); color: #fff; }
+
+  @media (max-width: 480px) {
+    .btn-primary, .btn-outline { min-width: 0; width: 100%; }
+  }
 
   /* Qualifikationsseite */
   .quali-kicker {
